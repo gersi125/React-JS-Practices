@@ -1,0 +1,56 @@
+html, body {
+    margin: 0;
+}
+
+header {
+  background-color:rgb(68, 121, 122);
+  display: flex;
+  justify-content: center;
+  color: white;
+  height: 55px;
+   
+}
+
+header > img {
+  width: 24px;
+  margin-right: 7px;
+}
+
+header > h1 {
+  padding-top: 0.2%;
+  font-size: 1.2rem;
+  font-weight: 200;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.location-entry {
+  display: flex;
+  padding: 30px 30px;
+}
+
+.location-country {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.location-image-container {
+  width: 135px;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 5px; 
+  flex-shrink: 0;
+  margin-right: 19px;
+}
+
+.location-image {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 5px; 
+  flex-shrink: 0;
+}
+
+.location-marker {
+  width: 7px;
+  margin-right: 4px;
+}
